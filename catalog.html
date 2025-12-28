@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — BookNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="wrap header-grid">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">BN</div>
+        <div class="brand-text">
+          <h1 class="brand-title">BookNest</h1>
+          <p class="brand-subtitle">каталог • вибір • кошик</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <a class="nav-link" href="index.html">Головна</a>
+        <a class="nav-link is-active" href="catalog.html">Каталог</a>
+        <a class="nav-link" href="login.html">Вхід</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="chip" id="cartBtn" type="button">
+          🧺 Кошик: <span id="cartCount">0</span>
+        </button>
+        <button class="chip" id="themeBtn" type="button">🌙 Тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="wrap page">
+    <section class="page-head">
+      <h2>Каталог книг</h2>
+      <p class="muted">
+        Пошук і фільтри працюють на JavaScript. Додавання в кошик — через localStorage.
+      </p>
+    </section>
+
+    <section class="filters card">
+      <!-- Додано заголовок для валідатора (не видно на сторінці) -->
+      <h2 class="sr-only">Фільтри каталогу</h2>
+
+      <div class="filters-grid">
+        <label class="field">
+          <span>Пошук</span>
+          <input id="q" type="search" placeholder="Напр.: увага, звичка, історія..." autocomplete="off">
+        </label>
+
+        <label class="field">
+          <span>Категорія</span>
+          <select id="cat">
+            <option value="all">Усі</option>
+            <option value="nonfiction">Нон-фікшн</option>
+            <option value="fiction">Художня</option>
+            <option value="short">Короткі тексти</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Настрій</span>
+          <select id="mood">
+            <option value="all">Будь-який</option>
+            <option value="calm">Спокій</option>
+            <option value="focus">Фокус</option>
+            <option value="inspire">Натхнення</option>
+            <option value="drive">Драйв</option>
+          </select>
+        </label>
+
+        <button class="btn btn-primary" id="applyBtn" type="button">Застосувати</button>
+      </div>
+    </section>
+
+    <section class="grid-cards" id="grid" aria-label="Список книг"></section>
+
+    <section class="modal" id="cartModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="modal-backdrop" data-close="1"></div>
+      <div class="modal-panel">
+        <div class="modal-head">
+          <h3 id="cartTitle">Ваш кошик</h3>
+          <button class="icon-btn" type="button" data-close="1" aria-label="Закрити">✕</button>
+        </div>
+        <div class="modal-body" id="cartBody"></div>
+        <div class="modal-foot">
+          <button class="btn btn-soft" type="button" id="clearCartBtn">Очистити</button>
+          <a class="btn btn-primary" href="login.html">Оформити (демо)</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>© <span id="year"></span> BookNest • Каталог (демо)</p>
+      <p class="muted">Порада: спробуй фільтр “Спокій” або “Фокус”.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

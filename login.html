@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вхід — BookNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="wrap header-grid">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">BN</div>
+        <div class="brand-text">
+          <h1 class="brand-title">BookNest</h1>
+          <p class="brand-subtitle">вхід • профіль • демо</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <a class="nav-link" href="index.html">Головна</a>
+        <a class="nav-link" href="catalog.html">Каталог</a>
+        <a class="nav-link is-active" href="login.html">Вхід</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="chip" id="themeBtn" type="button">🌙 Тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="wrap page">
+    <section class="page-head">
+      <h2>Вхід до кабінету (демо)</h2>
+      <p class="muted">
+        Це навчальна форма: перевірка виконується на JS без сервера.
+        Можна вводити будь-який email, пароль — мінімум 4 символи.
+      </p>
+    </section>
+
+    <section class="card auth">
+      <form id="loginForm" novalidate>
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" placeholder="name@example.com" required>
+        </label>
+
+        <label class="field">
+          <span>Пароль</span>
+          <input type="password" name="password" placeholder="••••" minlength="4" required>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" name="remember">
+          <span>Запам’ятати мене (демо)</span>
+        </label>
+
+        <button class="btn btn-primary" type="submit">Увійти</button>
+        <p class="muted small">
+          Після входу з’явиться повідомлення та кнопка повернення в каталог.
+        </p>
+      </form>
+
+      <div class="result" id="loginResult" hidden>
+        <h3>Успішно!</h3>
+        <p>Вхід виконано (демо). Тепер можна повернутися в каталог.</p>
+        <div class="row">
+          <a class="btn btn-primary" href="catalog.html">До каталогу</a>
+          <button class="btn btn-soft" type="button" id="logoutBtn">Вийти</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>© <span id="year"></span> BookNest • Вхід (демо)</p>
+      <p class="muted">Дані не надсилаються в інтернет.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

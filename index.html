@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookNest — Книжковий простір</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="wrap header-grid">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">BN</div>
+        <div class="brand-text">
+          <h1 class="brand-title">BookNest</h1>
+          <p class="brand-subtitle">читання • думки • натхнення</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <a class="nav-link is-active" href="index.html">Головна</a>
+        <a class="nav-link" href="catalog.html">Каталог</a>
+        <a class="nav-link" href="login.html">Вхід</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="chip" id="themeBtn" type="button" aria-label="Перемкнути тему">
+          🌙 Тема
+        </button>
+        <a class="chip chip-accent" href="catalog.html">📚 Обрати книгу</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="sidebar" aria-label="Швидка навігація">
+      <div class="card">
+        <h2 class="card-title">Навігація по тексту</h2>
+        <ol class="toc">
+          <li><a href="#why">Навіщо читати сьогодні</a></li>
+          <li><a href="#how">Як обрати “свою” книгу</a></li>
+          <li><a href="#genres">Жанри і настрій</a></li>
+          <li><a href="#notes">Нотатки та цитати</a></li>
+          <li><a href="#rituals">Ритуали читання</a></li>
+          <li><a href="#plan">План на 7 днів</a></li>
+        </ol>
+      </div>
+
+      <div class="card mini">
+        <h3 class="card-title">Міні-порада</h3>
+        <p class="muted">
+          Якщо не знаєш з чого почати — зайди в каталог і відфільтруй
+          за настроєм: “спокій”, “натхнення”, “фокус”.
+        </p>
+        <a class="btn btn-soft" href="catalog.html">Перейти в каталог</a>
+      </div>
+
+      <div class="card mini">
+        <h3 class="card-title">Статус</h3>
+        <ul class="list">
+          <li>🕮 Новинки: <span class="pill">щотижня</span></li>
+          <li>✍️ Цитати: <span class="pill">збереження</span></li>
+          <li>🧺 Кошик: <span class="pill">localStorage</span></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main id="content" class="content" aria-label="Основний вміст">
+      <section class="hero">
+        <div class="hero-text">
+          <h2 class="hero-title">Книжковий простір для тих, хто любить сенси</h2>
+          <p class="hero-lead">
+            BookNest — навчальний приклад сайту з семантичною структурою,
+            великим текстом і внутрішньою навігацією. Дизайн зроблений у
+            темній палітрі з акцентами, щоб виглядало “не як у всіх”.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="catalog.html">Відкрити каталог</a>
+            <a class="btn btn-outline" href="#plan">План на 7 днів</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 360" focusable="false" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="currentColor" stop-opacity="0.20"></stop>
+                <stop offset="1" stop-color="currentColor" stop-opacity="0.03"></stop>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="520" height="360" rx="28" fill="url(#g1)"></rect>
+            <g fill="currentColor" opacity="0.85">
+              <rect x="70" y="90" width="110" height="190" rx="14"></rect>
+              <rect x="200" y="120" width="120" height="160" rx="14" opacity="0.75"></rect>
+              <rect x="345" y="80" width="105" height="200" rx="14" opacity="0.60"></rect>
+            </g>
+            <g fill="none" stroke="currentColor" opacity="0.25" stroke-width="4">
+              <path d="M85 110 h80"></path>
+              <path d="M215 145 h92"></path>
+              <path d="M360 100 h75"></path>
+              <path d="M85 135 h70"></path>
+              <path d="M215 170 h102"></path>
+              <path d="M360 125 h65"></path>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <article class="article">
+        <!-- Додано заголовок для валідатора (не видно на сторінці) -->
+        <h2 class="sr-only">Основний текст: поради щодо читання</h2>
+
+        <section id="why" class="block">
+          <h2>Навіщо читати сьогодні</h2>
+          <p>
+            У потоці повідомлень та коротких відео мозок звикає до швидких “нагород”.
+            Читання довгих текстів — це тренування уваги, послідовності та вміння
+            тримати думку. Навіть 15–20 хвилин на день можуть повернути відчуття
+            спокою та структурованості.
+          </p>
+          <p>
+            Читання не обов’язково має бути “героїчним”. Воно може бути
+            легким ритуалом: чай, тиша, 10 сторінок. Головне — регулярність.
+          </p>
+        </section>
+
+        <section id="how" class="block">
+          <h2>Як обрати “свою” книгу</h2>
+          <p>
+            Почни з запиту. Не “що модно”, а “що мені зараз потрібно”:
+            відпочити, надихнутися, зрозуміти тему, розвинути навичку.
+          </p>
+          <ul class="bullet">
+            <li><strong>Настрій:</strong> спокій / драйв / фокус / легкість.</li>
+            <li><strong>Час:</strong> оповідання, якщо є 20 хв; роман — якщо є ритм.</li>
+            <li><strong>Складність:</strong> простіше — краще для повернення звички.</li>
+          </ul>
+          <p>
+            Якщо сумніваєшся — обирай коротший формат. Завершена книга
+            дає відчуття прогресу й підсилює мотивацію.
+          </p>
+        </section>
+
+        <section id="genres" class="block">
+          <h2>Жанри і настрій</h2>
+          <p>
+            Жанри — це не “ярлики”, а способи розповісти історію. Спробуй
+            мислити настроями:
+          </p>
+          <div class="grid-2">
+            <div class="note">
+              <h3>🕯️ Спокій</h3>
+              <p>Есеїстика, сучасна проза, короткі оповідання, мемуари.</p>
+            </div>
+            <div class="note">
+              <h3>⚡ Драйв</h3>
+              <p>Трилер, пригоди, детектив, фантастика з активною динамікою.</p>
+            </div>
+            <div class="note">
+              <h3>🎯 Фокус</h3>
+              <p>Нон-фікшн, практичні книги, навчальні посібники.</p>
+            </div>
+            <div class="note">
+              <h3>🌿 Натхнення</h3>
+              <p>Біографії, історії успіху, книги про творчість і мислення.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="notes" class="block">
+          <h2>Нотатки та цитати</h2>
+          <p>
+            Нотатки — це міст між прочитаним і власними думками. Спробуй
+            формат “1 цитата + 1 висновок + 1 дія”. Так читання перетворюється
+            на практику.
+          </p>
+          <blockquote class="quote">
+            “Не варто читати багато. Варто читати уважно.”
+            <span class="quote-author">— нотатка читача</span>
+          </blockquote>
+        </section>
+
+        <section id="rituals" class="block">
+          <h2>Ритуали читання</h2>
+          <p>
+            Ритуал — це сигнал мозку: “зараз ми перемикаємось у глибину”.
+            Нехай він буде маленьким:
+          </p>
+          <ol class="steps">
+            <li>Вимкни зайві сповіщення на 20 хв.</li>
+            <li>Постав таймер, щоб не “перевіряти час”.</li>
+            <li>Після читання — 2 речення підсумку для себе.</li>
+          </ol>
+        </section>
+
+        <section id="plan" class="block">
+          <h2>План на 7 днів</h2>
+          <p class="muted">Мета: повернути звичку читання без стресу.</p>
+
+          <div class="table-wrap" role="region" aria-label="План читання на 7 днів" tabindex="0">
+            <table class="plan">
+              <thead>
+                <tr>
+                  <th scope="col">День</th>
+                  <th scope="col">Дія</th>
+                  <th scope="col">Час</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Обрати одну коротку книгу / збірку</td><td>10 хв</td></tr>
+                <tr><td>2</td><td>Прочитати 5–10 сторінок</td><td>15 хв</td></tr>
+                <tr><td>3</td><td>1 цитата + 1 висновок</td><td>15 хв</td></tr>
+                <tr><td>4</td><td>Пауза: перечитати нотатки</td><td>10 хв</td></tr>
+                <tr><td>5</td><td>Продовжити читання</td><td>20 хв</td></tr>
+                <tr><td>6</td><td>Описати “про що книга для мене”</td><td>15 хв</td></tr>
+                <tr><td>7</td><td>Завершити або скласти план на наступний тиждень</td><td>15 хв</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <h3>Готово перейти до каталогу?</h3>
+            <p>Там є пошук, фільтри та кнопка “в кошик”.</p>
+            <a class="btn btn-primary" href="catalog.html">Відкрити каталог</a>
+          </div>
+        </section>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>© <span id="year"></span> BookNest • Навчальний приклад сайту (HTML + CSS + JS)</p>
+      <p class="muted">Контакти: info@booknest.example (демо)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
